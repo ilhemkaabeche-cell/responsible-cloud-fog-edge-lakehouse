@@ -10,7 +10,7 @@ Group: Nicolas Canale, Victor Delouzillières, Anna Gudin, Mejine Jeudy, Ilhem K
 |---|---|
 | `Report - Responsible Cloud-Fog-Edge Deployment.pdf` | The written report (6 pages, Parts 1 to 5) |
 | `cloud_fog_edge_lakehouse_tourism_star_GROUP.ipynb` | The course notebook with our additions, already executed |
-| `video/` | Our video |
+| `Cloud-Fog-Edge video` | Our video |
 
 Public gist of the notebook: https://gist.github.com/ilhemkaabeche-cell/25cf1435515afaad3c2279d4b6efa34b. To run it, open the gist and click "Open in Colab", or upload the `.ipynb` file to Google Colab.
 
